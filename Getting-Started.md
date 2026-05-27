@@ -18,6 +18,7 @@ See [kubernetes/](https://github.com/lemker/unifi-os-server/tree/main/kubernetes
 Note that currently Kubernetes deployments require `privileged: true` in order to function. See [#51](https://github.com/lemker/unifi-os-server/issues/51).
 
 # Migrating
+If you're changing the inform address by migrating to a different host or new IP/domain, you may want to update your UniFi devices' `set-inform` address before migration.
 ## Migrating from Network Controller
 The easiest way to migrate from UniFi Network Controller to UniFi OS Server is to use backup and restore:
 1. Backup Network Controller config
