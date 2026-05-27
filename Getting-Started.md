@@ -29,6 +29,8 @@ The easiest way to migrate from UniFi Network Controller to UniFi OS Server is t
 ## Migrating from UniFi OS Server Native Installation
 To migrate from a standard installation of UniFi OS Server (as provided by UniFi), follow the same backup and restore steps as above.
 
+To migrate existing history, see [#53](https://github.com/lemker/unifi-os-server/issues/53).
+
 ## Network Version Mismatch
 If your backup file is from a newer Network version than what's bundled with UniFi OS Server, restore will not work. You will first need to:
 1. Setup UniFi OS Server without restore, using a temporary local user
