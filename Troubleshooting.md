@@ -1,4 +1,3 @@
-# Troubleshooting
 UniFi OS Server runs as a collection of systemd services inside a container. When a service does not start properly, it can break the startup sequence and prevent the next service from starting.
 
 At a high level, the service startup sequence is as follows: postgres > mongodb > unifi-core > unifi
