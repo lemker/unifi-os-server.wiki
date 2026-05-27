@@ -33,3 +33,10 @@ If your backup file is from a newer Network version than what's bundled with Uni
 1. Setup UniFi OS Server without restore, using a temporary local user
 2. Navigate to **Settings** > **Control Plane** > **Updates** and update **Network**
 3. Restore backup from **Settings** > **Control Plane** > **Backups** > **Restore**
+
+# Updating
+## Update UniFi OS Server
+To update UniFi OS Server, use `docker pull ghcr.io/lemker/unifi-os-server:latest` or update the pinned tag in your Docker Compose file. You may wish to setup alerts for when new releases are published on GitHub or use a GitOps method like Renovate to keep your container updated.
+
+## Update Applications
+To update UniFi applications like Network, InnerSpace, etc. use the UniFi OS Server GUI: navigate to **Settings** > **Control Plane** > **Updates**
