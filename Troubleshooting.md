@@ -2,7 +2,7 @@ UniFi OS Server runs as a collection of systemd services inside a container. Whe
 
 At a high level, the service startup sequence is as follows: postgres > mongodb > unifi-core > unifi
 
-## Check Logs
+# Check Logs
 View the container logs with `docker logs unifi-os-server`. The output should look similar to:
 ```bash
 No UOS_UUID present, generating...
@@ -12,7 +12,7 @@ Setting UOS_SERVER_VERSION to 5.0.8
 Setting FIRMWARE_PLATFORM to linux-x64
 ```
 
-## Check Services
+# Check Services
 Make sure all services are up and running inside the container. Open a shell into the container with `docker exec -it unifi-os-server bash` and run:
 ```bash
 systemctl --type=service list-units
