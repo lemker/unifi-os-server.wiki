@@ -55,6 +55,7 @@ The output should look similar to:
 
 # Creating an Issue
 If the above troubleshooting steps did not resolve your issue, please feel free to create a new [issue](https://github.com/lemker/unifi-os-server/issues/new) in the repo with the following information:
-* Your host specs including device/platform, OS, CPU, RAM, and number of connected devices
+* Your host specs including hardware, OS, CPU, RAM, and number of connected devices
+* Your Docker Compose file
 * The container logs
 * The output of `systemctl --type=service list-units` from inside the container
